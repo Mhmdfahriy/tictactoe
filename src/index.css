@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e0f7fa;
+  font-family: 'Arial', sans-serif;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; 
+  width: 350px;
+  height: 350px;
+  padding: 10px;
+  background-color: #ffffff; 
+  border-radius: 15px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #ffffff;
+  border: 2px solid #00796b; 
+  border-radius: 10px;
+  font-size: 36px; 
+  color: #000000;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s; 
+}
+
+.square:hover {
+  background-color: #b2dfdb; 
+}
+
+.square:active {
+  transform: scale(0.95);
+}
+
+.status {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #004d40; 
+}
+
+.controls {
+  text-align: center; 
+  margin-top: 20px;
+}
+
+.start-button, .reset-button {
+  padding: 10px 20px; 
+  font-size: 18px; 
+  border: none; 
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s;
+}
+
+.start-button {
+  background-color: #4CAF50; 
+  color: white;
+}
+
+.reset-button {
+  background-color: #f44336;
+  color: white; 
+  margin-left: 10px;
+}
+
+.start-button:hover {
+  background-color: #45a049;
+}
+
+.reset-button:hover {
+  background-color: #e53935;
+}
+
+.start-button:active, .reset-button:active {
+  transform: scale(0.95);
+}
