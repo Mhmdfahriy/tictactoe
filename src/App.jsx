@@ -30,11 +30,11 @@ export default function Board() {
   const status = winner 
     ? `Winner: ${winner}` 
     : isDraw 
-    ? `It's a Draw! 🤝` 
+    ? `Seri! 🤝` 
     : `Next player: ${xIsNext ? 'X' : 'O'}`;
 
   function handleClick(i) {
-    if (!gameStarted || squares[i] || winner || isDraw) return; // ✅ stop kalau draw
+    if (!gameStarted || squares[i] || winner || isDraw) return; 
     const nextSquares = squares.slice();
     nextSquares[i] = xIsNext ? 'X' : 'O';
     setSquares(nextSquares);
